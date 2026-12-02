@@ -17,7 +17,7 @@ R = TypeVar("R")
 
 
 def bytes_to_str(in_bytes: bytes) -> str:
-    return in_bytes.rstrip(b"\x00").decode()
+    return in_bytes.rstrip(b"\x00").decode("utf-8")
 
 
 class FArchiveReader:
